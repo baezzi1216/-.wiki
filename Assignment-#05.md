@@ -50,5 +50,5 @@
 
 5.6.4 Export map
 
-![image](https://user-images.githubusercontent.com/112948424/198918354-4f7d136d-9667-43df-99dc-2d211b19057a.png)
+![image](https://user-images.githubusercontent.com/112948424/198919050-ab1c05b7-8df0-4187-b225-0e3d962a4456.png)
 
