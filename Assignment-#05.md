@@ -42,7 +42,6 @@
 
 ![image](https://user-images.githubusercontent.com/112948424/198914129-d31db663-6371-4428-a7ce-16999dc1e931.png)
 
-![image](https://user-images.githubusercontent.com/112948424/198914704-c8001c08-8f9e-494b-ac6d-fd0f820ec95b.png)
 
 ![image](https://user-images.githubusercontent.com/112948424/198915888-575e1d37-af31-45b1-afc9-ed2cab93bc57.png)
 
